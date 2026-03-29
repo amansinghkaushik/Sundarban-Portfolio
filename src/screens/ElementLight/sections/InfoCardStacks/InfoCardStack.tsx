@@ -7,9 +7,9 @@ import AnimatedButton from "../../../../components/animations/AnimatedButton";
 gsap.registerPlugin(ScrollTrigger);
 
 // Image paths
-const pic1 = "https://images.pexels.com/photos/6995417/pexels-photo-6995417.jpeg";
-const pic2 = "https://images.pexels.com/photos/31416070/pexels-photo-31416070.jpeg";
-const pic3 = "https://images.pexels.com/photos/6591425/pexels-photo-6591425.jpeg";
+const pic1 = "https://images.pexels.com/photos/6995417/pexels-photo-6995417.jpeg?auto=compress&cs=tinysrgb&w=1080&q=70";
+const pic2 = "https://images.pexels.com/photos/31416070/pexels-photo-31416070.jpeg?auto=compress&cs=tinysrgb&w=1080&q=70";
+const pic3 = "https://images.pexels.com/photos/6591425/pexels-photo-6591425.jpeg?auto=compress&cs=tinysrgb&w=1080&q=70";
 
 export const InfoCardsStack = (): JSX.Element => {
   const containerRef = useRef<HTMLDivElement>(null);
@@ -60,9 +60,10 @@ export const InfoCardsStack = (): JSX.Element => {
             trigger: containerRef.current,
             start: "top top",
             end: "+=300%",
-            scrub: true,
+            scrub: 1,
             pin: true,
             anticipatePin: 1,
+            fastScrollEnd: true,
           }
         });
 
@@ -77,6 +78,7 @@ export const InfoCardsStack = (): JSX.Element => {
               opacity: 1,
               duration: 1,
               ease: "power2.inOut",
+              force3D: true, // Hardware acceleration
             }, index)
               .to(cards[index + 1], {
                 yPercent: 0,
@@ -85,6 +87,7 @@ export const InfoCardsStack = (): JSX.Element => {
                 opacity: 1,
                 duration: 1,
                 ease: "power2.inOut",
+                force3D: true, // Hardware acceleration
               }, index);
           }
         });
@@ -110,7 +113,8 @@ export const InfoCardsStack = (): JSX.Element => {
             scale: 1.05,
             duration: 0.4,
             paused: true,
-            ease: "power2.out"
+            ease: "power2.out",
+            force3D: true
           });
 
           image.addEventListener('mouseenter', () => imageHover.play());
@@ -298,7 +302,7 @@ export const InfoCardsStack = (): JSX.Element => {
                 {/* Card 1 Layout: Image Left */}
                 {card.layout === "image-left" && (
                   <section className="w-full h-full flex justify-center bg-gradient-to-b from-green-50/20 to-white px-4 md:px-10 py-10">
-                    <div className="w-full max-w-[1163px] lg:max-w-[1163px] h-[calc(100vh-80px)] gap-5 flex relative transition-all duration-300">
+                    <div className="w-full max-w-7xl h-[calc(100vh-80px)] gap-5 flex relative transition-all duration-300">
                       <div className="w-2/4 relative group">
                         <img
                           ref={(el) => addToImageRefs(el, index)}
@@ -360,7 +364,7 @@ export const InfoCardsStack = (): JSX.Element => {
                 {/* Card 2 Layout: Image Center */}
                 {card.layout === "image-center" && (
                   <section className="w-full h-full flex justify-center bg-gradient-to-b from-green-50/20 to-white px-4 md:px-10 py-10">
-                    <div className="w-full max-w-[1163px] lg:max-w-[1163px] h-[calc(100vh-80px)] gap-5 flex relative transition-all duration-300">
+                    <div className="w-full max-w-7xl h-[calc(100vh-80px)] gap-5 flex relative transition-all duration-300">
                       <div className="w-1/4 flex justify-center">
                         <div className="flex p-2 flex-col">
                           <div className="space-y-4">
@@ -421,7 +425,7 @@ export const InfoCardsStack = (): JSX.Element => {
                 {/* Card 3 Layout: Image Right */}
                 {card.layout === "image-right" && (
                   <section className="w-full h-full flex justify-center bg-gradient-to-b from-green-50/20 to-white px-4 md:px-10 py-10 relative bg-white">
-                    <div className="w-full max-w-[1163px] lg:max-w-[1163px] gap-5 h-[calc(100vh-80px)] flex relative transition-all duration-300">
+                    <div className="w-full max-w-7xl gap-5 h-[calc(100vh-80px)] flex relative transition-all duration-300">
                       <div className="w-2/4 gap-5 flex">
                         <div className="flex w-1/2 p-2 flex-col">
                           <div className="space-y-4">

@@ -8,7 +8,7 @@ import  AnimatedButton  from "../../../../components/animations/AnimatedButton";
 
 gsap.registerPlugin(ScrollTrigger);
 
-const Herobg = "https://images.pexels.com/photos/8514903/pexels-photo-8514903.jpeg";
+const Herobg = "https://images.pexels.com/photos/8514903/pexels-photo-8514903.jpeg?auto=compress&cs=tinysrgb&w=1920&q=75";
 const logo = "/src/photos/LOGOBGBlack.svg";
 
 interface HeroSectionProps {
@@ -114,7 +114,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onLoad }) => {
             trigger: heroRef.current,
             start: "top top",
             end: "bottom top",
-            scrub: true,
+            scrub: 0.5,
             fastScrollEnd: true,
           }
         });
@@ -173,7 +173,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onLoad }) => {
 
   return (
     <>
-      <section ref={heroRef} className="relative w-full lg:h-screen md:h-[90vh] sm:h-[90vh] overflow-hidden" style={{ overflow: menuOpen ? 'visible' : 'hidden' }}>
+      <section ref={heroRef} className="relative w-full h-[100dvh] sm:h-[90vh] lg:h-screen overflow-hidden" style={{ overflow: menuOpen ? 'visible' : 'hidden' }}>
         <div className="relative h-full">
           {/* Parallax Background with Gradient Overlay - exactly as original */}
           <div className="absolute inset-0 overflow-hidden">
@@ -192,7 +192,7 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onLoad }) => {
           {/* Main content - exactly as original layout */}
           <div className="relative z-10 h-full flex items-center flex-col max-w-full">
             {/* Header with logo and menu/login wrapper - exactly as original */}
-            <header className="flex w-full max-w-[1203px]  items-center justify-between px-4 md:px-10 py-7 overflow-visible">
+            <header className="flex w-full max-w-7xl mx-auto items-center justify-between px-4 md:px-10 py-7 overflow-visible">
               {/* Logo - exactly as original */}
               <div className="flex items-center">
                 <img
@@ -233,13 +233,13 @@ export const HeroSection: React.FC<HeroSectionProps> = ({ onLoad }) => {
             </header>
 
             {/* Main content - exactly as original layout */}
-            <main className="flex-1 flex flex-col w-full max-w-[1203px] justify-between px-4 sm:px-6 md:px-10 pb-6 sm:pb-8 md:pb-14 mt-4 sm:mt-6 md:mt-8">
+            <main className="flex-1 flex flex-col w-full max-w-7xl mx-auto justify-between px-4 sm:px-6 md:px-10 pb-6 sm:pb-8 md:pb-14 mt-4 sm:mt-6 md:mt-8">
               <div className="max-w-full md:max-w-[718px]">
                 <div className="mb-4 sm:mb-5">
                   <SplitText
                     text="Sundarban."
                     tag="h1"
-                    className="[font-family:'Inter',Helvetica] font-bold text-black/90 text-9xl sm:text-5xl md:text-9xl lg:text-9xl xl:text-9xl tracking-[-0.5px] sm:tracking-[-1px] md:tracking-[-1.5px] lg:tracking-[-2px] xl:tracking-[-2.5px] leading-tight sm:leading-tight md:leading-[1.1] lg:leading-[1.05] xl:leading-[1.0] overflow-visible whitespace-nowrap"
+                    className="[font-family:'Inter',Helvetica] font-bold text-black/90 text-[13vw] sm:text-8xl md:text-9xl lg:text-[140px] tracking-[-0.05em] leading-tight sm:leading-tight md:leading-[1.1] lg:leading-[1.05] xl:leading-[1.0] overflow-visible whitespace-nowrap"
                     delay={150}
                     duration={0.5}
                     ease="power3.out"

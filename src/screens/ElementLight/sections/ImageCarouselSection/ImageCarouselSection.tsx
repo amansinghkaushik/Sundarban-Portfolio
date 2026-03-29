@@ -2,14 +2,14 @@ import React, { useEffect, useRef } from "react";
 import { gsap } from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import CircularGallery from './CircularGallery';
-const f1 = "https://images.pexels.com/photos/20889052/pexels-photo-20889052.jpeg";
-const f2 = "https://images.pexels.com/photos/2876511/pexels-photo-2876511.jpeg";
-const f3 = "https://images.pexels.com/photos/1061623/pexels-photo-1061623.jpeg";
-const f10 = "https://images.pexels.com/photos/32465940/pexels-photo-32465940.jpeg";
-const f13 = "https://images.pexels.com/photos/2215534/pexels-photo-2215534.jpeg";
-const f15 = "https://images.pexels.com/photos/1250260/pexels-photo-1250260.jpeg";
-const f16 = "https://images.pexels.com/photos/259670/pexels-photo-259670.jpeg";
-const f20 = "https://images.pexels.com/photos/1671325/pexels-photo-1671325.jpeg";
+const f1 = "https://images.pexels.com/photos/20889052/pexels-photo-20889052.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f2 = "https://images.pexels.com/photos/2876511/pexels-photo-2876511.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f3 = "https://images.pexels.com/photos/1061623/pexels-photo-1061623.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f10 = "https://images.pexels.com/photos/32465940/pexels-photo-32465940.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f13 = "https://images.pexels.com/photos/2215534/pexels-photo-2215534.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f15 = "https://images.pexels.com/photos/1250260/pexels-photo-1250260.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f16 = "https://images.pexels.com/photos/259670/pexels-photo-259670.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
+const f20 = "https://images.pexels.com/photos/1671325/pexels-photo-1671325.jpeg?auto=compress&cs=tinysrgb&w=800&q=70";
 
 gsap.registerPlugin(ScrollTrigger);
 
